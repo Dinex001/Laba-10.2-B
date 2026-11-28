@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../UnitTest 10.2 B/UnitTest 10.2 B.vcxproj" />
+  <Project Path="Laba 10.2 B.vcxproj" />
+</Solution>
